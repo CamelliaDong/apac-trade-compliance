@@ -1,54 +1,22 @@
 {
-  "last_run": "2026-12-03T06:47:08.246462",
-  "run_result": "success",
-  "total_existing": 96,
-  "total_found": 18,
-  "rejected_non_regulation": 11,
-  "rejected_duplicates": 6,
-  "new_found": 1,
-  "new_added": 1,
+  "last_run": "2026-12-04T07:41:17.110818",
+  "run_result": "no_new",
+  "total_existing": 97,
+  "total_found": 12,
+  "rejected_non_regulation": 5,
+  "rejected_duplicates": 7,
+  "new_found": 0,
+  "new_added": 0,
   "needs_review": 0,
-  "entries": [
-    {
-      "id": "2026-082",
-      "title": "商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
-      "status": "pending",
-      "category": "Customs Supervision",
-      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_886fbbd244e54f75a330220a8dfb5a2e.html"
-    }
-  ],
+  "entries": [],
   "rejected_non_reg_details": [
     {
-      "title": "海关总署公告2026年第168号（关于加强报关行业信用管理有关事项的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/02/article_2026120"
+      "title": "图表：2026年前10个月我国服务进出口总额同比增长8.7%",
+      "reason": "Title matches non-regulation pattern: 进出口总额同[比增降]"
     },
     {
-      "title": "海关总署公告2026年第167号（关于报关企业依法履行合理审查义务相关事项的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/01/article_2026120"
-    },
-    {
-      "title": "海关总署公告2026年第166号（关于发布《长春2027第33届世界大学生冬季运动会海关通关须知》的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/01/article_2026120"
-    },
-    {
-      "title": "海关总署公告2026年第165号（关于进口非洲香子兰豆植物检疫要求的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-11/30/article_2026113"
-    },
-    {
-      "title": "海关总署公告2026年第164号（关于全面推广跨境电子商务网购保税进口商品跨关区退货业务的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-11/30/article_2026113"
-    },
-    {
-      "title": "海关总署公告2026年第162号（关于进一步规范进出口化妆品安全监管要求的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-11/24/article_2026112"
-    },
-    {
-      "title": "海关总署公告2026年第160号（关于进口尼加拉瓜烟叶植物检疫要求的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-11/23/article_2026112"
-    },
-    {
-      "title": "海关总署 农业农村部公告2026年第163号（关于防止拉脱维亚蓝舌病传入我国的公告）",
-      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-11/25/article_2026112"
+      "title": "图表：2026年前10个月我国服务进出口总额同比增长8.7%",
+      "reason": "Title matches non-regulation pattern: 进出口总额同[比增降]"
     },
     {
       "title": "中国人民银行 国家发展改革委 金融监管总局 中国证监会 国家外汇局 上海市人民政...",
@@ -64,6 +32,10 @@
     }
   ],
   "rejected_dup_details": [
+    {
+      "title": "商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
+      "reason": "numberCN already exists: 商务部公告2026年第66号"
+    },
     {
       "title": "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告",
       "reason": "numberCN already exists: 商务部公告2026年第64号"
