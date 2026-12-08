@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-07T07:27:41.951798",
+  "last_run": "2026-12-08T01:42:25.332705",
   "run_result": "no_new",
   "total_existing": 97,
-  "total_found": 12,
+  "total_found": 11,
   "rejected_non_regulation": 5,
-  "rejected_duplicates": 7,
+  "rejected_duplicates": 6,
   "new_found": 0,
   "new_added": 0,
   "needs_review": 0,
@@ -43,10 +43,6 @@
     {
       "title": "商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定",
       "reason": "numberCN already exists: 商务部公告2026年第62号"
-    },
-    {
-      "title": "2026年11月，商务部等8部门联合印发《服务贸易发展“十五五”规划》。商务部服务贸易和商贸服务业司负责人就《规划》进行了解读。",
-      "reason": "numberCN already exists: 2026年11月，商务部等8部门联合印发《服务贸易发展“十五五”规划》。商务部服务贸易和商贸服务业司负责人就《规划》进行了解读。"
     },
     {
       "title": "外汇领域行刑反向衔接工作指引",
