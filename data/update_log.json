@@ -1,22 +1,14 @@
 {
-  "last_run": "2026-12-08T17:58:35.866909",
-  "run_result": "success",
-  "total_existing": 97,
+  "last_run": "2026-12-09T03:36:25.941233",
+  "run_result": "no_new",
+  "total_existing": 98,
   "total_found": 13,
   "rejected_non_regulation": 5,
-  "rejected_duplicates": 7,
-  "new_found": 1,
-  "new_added": 1,
+  "rejected_duplicates": 8,
+  "new_found": 0,
+  "new_added": 0,
   "needs_review": 0,
-  "entries": [
-    {
-      "id": "2026-083",
-      "title": "图表：2026年前11个月我国货物贸易进出口增长20.8%",
-      "status": "pending",
-      "category": "Customs Supervision",
-      "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088200.htm"
-    }
-  ],
+  "entries": [],
   "rejected_non_reg_details": [
     {
       "title": "图表：2026年前10个月我国服务进出口总额同比增长8.7%",
@@ -54,7 +46,11 @@
     },
     {
       "title": "图表：2026年前11个月我国货物贸易进出口增长20.8%",
-      "reason": "URL duplicates another new entry in this batch"
+      "reason": "numberCN already exists: 图表：2026年前11个月我国货物贸易进出口增长20.8%"
+    },
+    {
+      "title": "图表：2026年前11个月我国货物贸易进出口增长20.8%",
+      "reason": "numberCN already exists: 图表：2026年前11个月我国货物贸易进出口增长20.8%"
     },
     {
       "title": "外汇领域行刑反向衔接工作指引",
