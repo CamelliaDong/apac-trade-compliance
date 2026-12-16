@@ -1,29 +1,14 @@
 {
-  "last_run": "2026-12-15T09:54:19.210706",
-  "run_result": "success",
-  "total_existing": 98,
+  "last_run": "2026-12-16T05:47:43.373798",
+  "run_result": "no_new",
+  "total_existing": 100,
   "total_found": 11,
   "rejected_non_regulation": 3,
-  "rejected_duplicates": 6,
-  "new_found": 2,
-  "new_added": 2,
+  "rejected_duplicates": 8,
+  "new_found": 0,
+  "new_added": 0,
   "needs_review": 0,
-  "entries": [
-    {
-      "id": "2026-084",
-      "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-      "status": "pending",
-      "category": "Export Control",
-      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_f7a61ffe07444bd5acce841b155faf35.html"
-    },
-    {
-      "id": "2026-085",
-      "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
-      "status": "pending",
-      "category": "FX Management",
-      "url": "https://www.safe.gov.cn/safe/2026/1214/28237.html"
-    }
-  ],
+  "entries": [],
   "rejected_non_reg_details": [
     {
       "title": "中国人民银行 国家发展改革委 金融监管总局 中国证监会 国家外汇局 上海市人民政...",
@@ -40,6 +25,10 @@
   ],
   "rejected_dup_details": [
     {
+      "title": "商务部公告2026年第68号 公布将德国辛德豪瑟材料有限公司移出出口管制管控名单",
+      "reason": "numberCN already exists: 商务部公告2026年第68号"
+    },
+    {
       "title": "商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
       "reason": "numberCN already exists: 商务部公告2026年第66号"
     },
@@ -50,6 +39,10 @@
     {
       "title": "商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定",
       "reason": "numberCN already exists: 商务部公告2026年第62号"
+    },
+    {
+      "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
+      "reason": "numberCN already exists: 国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知"
     },
     {
       "title": "外汇领域行刑反向衔接工作指引",
