@@ -1,14 +1,22 @@
 {
-  "last_run": "2026-12-20T21:21:25.810483",
-  "run_result": "no_new",
+  "last_run": "2026-12-21T04:57:12.901303",
+  "run_result": "success",
   "total_existing": 100,
-  "total_found": 11,
+  "total_found": 10,
   "rejected_non_regulation": 3,
-  "rejected_duplicates": 8,
-  "new_found": 0,
-  "new_added": 0,
+  "rejected_duplicates": 6,
+  "new_found": 1,
+  "new_added": 1,
   "needs_review": 0,
-  "entries": [],
+  "entries": [
+    {
+      "id": "2026-086",
+      "title": "商务部公告2026年第69号 公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定",
+      "status": "pending",
+      "category": "Trade Remedies",
+      "url": "https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_aebec3abc0804a119891b7fe079a7afb.html"
+    }
+  ],
   "rejected_non_reg_details": [
     {
       "title": "中国人民银行 国家发展改革委 金融监管总局 中国证监会 国家外汇局 上海市人民政...",
@@ -31,14 +39,6 @@
     {
       "title": "商务部公告2026年第66号 就欧盟碳边境调节机制及其扩大适用范围提案对中国贸易的影响公开征求意见",
       "reason": "numberCN already exists: 商务部公告2026年第66号"
-    },
-    {
-      "title": "商务部公告2026年第64号 2027年蔺草及蔺草制品出口配额招标公告",
-      "reason": "numberCN already exists: 商务部公告2026年第64号"
-    },
-    {
-      "title": "商务部公告2026年第62号  公布对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚所适用反倾销措施的期终复审裁定",
-      "reason": "numberCN already exists: 商务部公告2026年第62号"
     },
     {
       "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
