@@ -1,15 +1,43 @@
 {
-  "last_run": "2026-12-25T05:28:55.063600",
+  "last_run": "2026-12-25T13:26:49.101219",
   "run_result": "no_new",
   "total_existing": 102,
-  "total_found": 10,
-  "rejected_non_regulation": 3,
+  "total_found": 17,
+  "rejected_non_regulation": 10,
   "rejected_duplicates": 7,
   "new_found": 0,
   "new_added": 0,
   "needs_review": 0,
   "entries": [],
   "rejected_non_reg_details": [
+    {
+      "title": "海关总署公告2026年第179号（关于启用政府信息公开申请系统的公告）",
+      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/25/article_2026122"
+    },
+    {
+      "title": "海关总署公告2026年第178号（关于中国和塔吉克斯坦进出口禽肉检验检疫要求的公告）",
+      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/21/article_2026122"
+    },
+    {
+      "title": "海关总署公告2026年第176号（关于2027年中国海关统计数据公布时间的公告）",
+      "reason": "Title matches non-regulation pattern: 统计数据"
+    },
+    {
+      "title": "海关总署公告2026年第175号（关于实施携带宠物出境便利化检疫监管措施的公告）",
+      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/11/article_2026121"
+    },
+    {
+      "title": "海关总署公告2026年第170号（关于扩大进口药品通关“一单多核”联网核查试点的公告）",
+      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/07/article_2026120"
+    },
+    {
+      "title": "海关总署 农业农村部公告2026年第172号（关于防止墨西哥蓝舌病和塞尔维亚波莫拉夫列州新城疫传入我国的公告）",
+      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/09/article_2026120"
+    },
+    {
+      "title": "海关总署 农业农村部公告2026年第173号（关于防止几内亚比绍口蹄疫和牛传染性胸膜肺炎、赞比亚新城疫传入我国的公告）",
+      "reason": "press release URL: http://www.customs.gov.cn/customs/2026-12/09/article_2026120"
+    },
     {
       "title": "中国人民银行 国家发展改革委 金融监管总局 中国证监会 国家外汇局 上海市人民政...",
       "reason": "Title is truncated (likely statistics or summary data, not a regulation)"
