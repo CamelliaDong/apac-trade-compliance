@@ -1,14 +1,22 @@
 {
-  "last_run": "2026-12-31T05:49:48.318808",
-  "run_result": "no_new",
+  "last_run": "2026-12-31T14:12:11.149103",
+  "run_result": "success",
   "total_existing": 102,
-  "total_found": 9,
+  "total_found": 10,
   "rejected_non_regulation": 3,
   "rejected_duplicates": 6,
-  "new_found": 0,
-  "new_added": 0,
+  "new_found": 1,
+  "new_added": 1,
   "needs_review": 0,
-  "entries": [],
+  "entries": [
+    {
+      "id": "2026-088",
+      "title": "商务部公告2026年第74号 公布调整对加拿大反歧视措施",
+      "status": "pending",
+      "category": "Customs Supervision",
+      "url": "http://www.mofcom.gov.cn/zcfb/gpmy/art/2026/art_b47b659f1aaa44babf72a7d7a1ab79d4.html"
+    }
+  ],
   "rejected_non_reg_details": [
     {
       "title": "中国人民银行 国家发展改革委 金融监管总局 中国证监会 国家外汇局 上海市人民政...",
